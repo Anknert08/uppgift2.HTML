@@ -18,6 +18,10 @@ p.text {
 p.text2 {
     text-align: right;
 }
-p.text3 {
-    
+.line { 
+    text-decoration: none;
+}
+
+p.border {
+    border: 1mm solid black;
 }
